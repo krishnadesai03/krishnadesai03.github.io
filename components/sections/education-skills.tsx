@@ -17,8 +17,7 @@ const educationData: Education[] = [
     school: "Indiana University Bloomington (3.8 / 4.0)",
     duration: "Aug 2024 – May 2026",
     details: [
-      "Relevant Courses: Applied Algorithms, Applied Machine Learning, Data Mining, Data Visualization, Applied Database Technologies, Language Modeling",
-      "Gen AI Engineer (Faculty Assistant in Data Science) at IUB"
+      "Relevant Courses: Applied Algorithms, Applied Machine Learning, Data Mining, Data Visualization, Applied Database Technologies, Language Modeling"
     ]
   },
   {
@@ -35,28 +34,32 @@ const educationData: Education[] = [
 
 const skillsData = [
   {
-    category: "Languages & Visualization",
-    items: ["Python", "C++", "R", "SQL", "Power BI", "Tableau", "Streamlit", "Matplotlib", "Seaborn", "Plotly"]
+    category: "Languages & ML/NLP",
+    items: "Python, SQL, TypeScript, PyTorch, Hugging Face, XGBoost, scikit-learn, RoBERTa, entity resolution"
   },
   {
-    category: "Machine Learning & AI",
-    items: ["Scikit-learn", "XGBoost", "TensorFlow", "PyTorch", "Keras", "HuggingFace Transformers", "SHAP", "GANs", "LSTM", "NLP"]
+    category: "LLMs & Agentic AI",
+    items: "OpenAI, Anthropic Claude, Google Gemini, Llama, Mistral; LangGraph, LangChain, LlamaIndex; multi-agent workflows; tool/function calling, structured outputs, prompt and context engineering"
   },
   {
-    category: "Generative AI & Agents",
-    items: ["LangChain", "LangGraph", "RAG", "Vector Search (FAISS, ChromaDB, pgvector)", "Prompt Engineering", "Multi-Agent Systems", "OpenAI API", "FastAPI"]
+    category: "Retrieval & RAG",
+    items: "Hybrid retrieval (BM25 + dense), cross-encoder reranking, FAISS, pgvector, ChromaDB, SentenceTransformers"
   },
   {
-    category: "Data Engineering & Big Data",
-    items: ["Apache Airflow", "Spark (PySpark)", "Kafka", "ETL/ELT Pipelines", "Feature Engineering"]
+    category: "Evaluation & Safety",
+    items: "DeepEval, Langfuse, LLM-as-a-judge, golden datasets, regression testing, human-in-the-loop review"
   },
   {
-    category: "Cloud & Databases",
-    items: ["AWS (S3, EC2, Glue, Redshift, Athena, SageMaker, Lambda)", "MySQL", "PostgreSQL", "Snowflake", "MongoDB"]
+    category: "MLOps & Serving",
+    items: "FastAPI, Docker, MLflow, Airflow, CI/CD"
   },
   {
-    category: "MLOps & Tools",
-    items: ["Docker", "Git", "GitHub", "CI/CD"]
+    category: "Cloud",
+    items: "AWS (Bedrock, Lambda/ECS, SageMaker), Azure OpenAI, Azure AI Search"
+  },
+  {
+    category: "Data",
+    items: "PostgreSQL, PySpark, Snowflake"
   }
 ]
 
@@ -134,7 +137,7 @@ export function EducationSkillsSection() {
                 >
                   <h4 className="text-lg font-bold text-[#1C2314]">{skillGroup.category}:</h4>
                   <p className="text-gray-700 leading-relaxed text-md font-medium">
-                    {skillGroup.items.join(", ")}
+                    {skillGroup.items}
                   </p>
                 </motion.div>
               ))}

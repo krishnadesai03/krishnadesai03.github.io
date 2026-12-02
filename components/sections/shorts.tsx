@@ -7,8 +7,8 @@ import { FaHospitalAlt, FaAws, FaShieldAlt, FaProjectDiagram } from 'react-icons
 const achievementsData = [
   {
     id: 1,
-    title: "Smart Hospital MAS",
-    description: "Developed a multi-agent AI system for mood analysis, triage, scheduling, and bed allocation; improved hospital workflow efficiency. 2nd Runner-Up.",
+    title: "Smart Hospital Multi-Agent System",
+    description: "Built SHMAS, a multi-agent hospital system with five LangGraph agents that optimize hospital workflows, including triage, doctor scheduling, and bed management and conflict resolution.",
     icon: <FaHospitalAlt className="text-gray-700 w-5 h-5" />,
     hoverImage: "/certificate.jpeg", // Using one of the images from before
     link: "https://drive.google.com/file/d/1W0ufOArAAACcHMNx9Wb5TMh_nk4a_fxG/view?usp=drive_link"

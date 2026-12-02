@@ -35,19 +35,19 @@ const projects: Project[] = [
   },
   {
     id: 3,
-    title: "Splitmind",
-    image: "/splitmind.png",
-    description: "Multi-agent pipeline that turns any receipt into exact, fair settlements.",
-    tags: ["AI", "Multi-Agent", "Python"],
-    links: { github: "https://github.com/krishnadesai03/Splitmind" }
-  },
-  {
-    id: 4,
     title: "SHMAS project",
     image: "/shmas.png",
     description: "AI-powered agents optimizing hospital workflows in real time.",
     tags: ["AI", "Agents", "LANGGRAPH", "GROQ", "POSTGRES"],
     links: { github: "https://github.com/krishnadesai03/AIvengers" }
+  },
+  {
+    id: 4,
+    title: "Splitmind",
+    image: "/splitmind.png",
+    description: "Multi-agent pipeline that turns any receipt into exact, fair settlements.",
+    tags: ["AI", "Multi-Agent", "Python"],
+    links: { github: "https://github.com/krishnadesai03/Splitmind" }
   },
   {
     id: 5,

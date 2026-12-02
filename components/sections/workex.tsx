@@ -12,49 +12,77 @@ type WorkExperience = {
 }
 
 const workExperienceData: WorkExperience[] = [
+  // Previous experiences, hidden from the portfolio
+  // {
+  //   id: 1,
+  //   role: "AI & Data Engineer",
+  //   company: "AI & Data Engineer @ Project 990",
+  //   duration: "August 2025 – Present",
+  //   details: [
+  //     "Architected an XGBoost-based entity matching system for a 13M+ record dataset, reducing processing time by 42% and candidate search space by 50% through scalable entity resolution and candidate generation",
+  //     "Built a RoBERTa NLP pipeline for 175K+ nonprofit records, improving tagging consistency by 30% through GPU-accelerated inference.",
+  //     "Built a hybrid retrieval framework combining BM25 and FAISS vector search, enhancing answer relevance and attaining an MRR of 0.919 to improve nonprofit search and discovery.",
+  //     "Developed an LLM-based classification pipeline using few-shot learning and rule-based prompt engineering to map 60K+ nonprofit mission statements to 17 UN SDGs, leveraging transformer-based topic extraction and relevance scoring to improve categorization."
+  //   ]
+  // },
+  // {
+  //   id: 2,
+  //   role: "Gen AI Engineer",
+  //   company: "Gen AI Engineer @ IUB",
+  //   duration: "January 2026 – May 2026",
+  //   details: [
+  //     "Built a Pix2Pix-based generative AI system to create museum-style architectural floorplans from spatial room-block constraints, using PyTorch, OpenCV, OCR, and conditional image-to-image translation.",
+  //     "Designed a 5-channel conditioning pipeline combining RGB overlays, room polygon masks, and centroid heatmaps, improving the model’s ability to learn wall geometry, room boundaries, corridors, and interior partitions.",
+  //     "Optimized a 7-level U-Net generator and spectral-normalized PatchGAN discriminator with hinge GAN loss, L1 reconstruction loss, InstanceNorm, gradient clipping, and CPU-based training across 300 epochs on 1000 floorplan pairs."
+  //   ]
+  // },
+  // {
+  //   id: 3,
+  //   role: "Data Analyst",
+  //   company: "Data Analyst @ Project 990",
+  //   duration: "May 2025 – August 2025",
+  //   details: [
+  //     "Refactored a large-scale extraction pipeline for 2M+ nonprofit records, building a scalable Python-based migration framework to convert unstructured IRS Form 990 filings into structured datasets, improving pipeline efficiency by 20%.",
+  //     "Discovered and resolved thousands of critical duplicate records during pipeline refactoring, implementing robust deduplication logic that reduced duplicate records by 10%.",
+  //     "Designed the “U.S. Education Philanthropy Desert” from scratch by preprocessing 3.6M records and developing layered geospatial visualizations in Tableau, enabling interactive analysis across 3,000+ U.S. counties."
+  //   ]
+  // },
+  // {
+  //   id: 4,
+  //   role: "Data Science Intern",
+  //   company: "Data Science Intern @ TCR Innovation",
+  //   duration: "January 2022 – April 2022",
+  //   details: [
+  //     "Orchestrated ETL pipelines with Airflow and PostgreSQL, enabling scalable ingestion and transformation of 300K+ employee records.",
+  //     "Engineered feature pipelines and trained PySpark models for attrition prediction, achieving 85% accuracy with enhanced data flow.",
+  //     "Deployed Power BI dashboards and monitoring tools, cutting reporting latency by 30% and enabling real-time HR insights."
+  //   ]
+  // },
   {
-    id: 1,
-    role: "AI & Data Engineer",
-    company: "AI & Data Engineer @ Project 990",
-    duration: "August 2025 – Present",
+    id: 5,
+    role: "AI Engineer",
+    company: "AI Engineer @ Thomson Reuters",
+    duration: "Oct 2025 – Present | USA",
     details: [
-      "Architected an XGBoost-based entity matching system for a 13M+ record dataset, reducing processing time by 42% and candidate search space by 50% through scalable entity resolution and candidate generation",
-      "Built a RoBERTa NLP pipeline for 175K+ nonprofit records, improving tagging consistency by 30% through GPU-accelerated inference.",
-      "Built a hybrid retrieval framework combining BM25 and FAISS vector search, enhancing answer relevance and attaining an MRR of 0.919 to improve nonprofit search and discovery.",
-      "Developed an LLM-based classification pipeline using few-shot learning and rule-based prompt engineering to map 60K+ nonprofit mission statements to 17 UN SDGs, leveraging transformer-based topic extraction and relevance scoring to improve categorization."
+      "Designed hybrid retrieval (BM25, FAISS dense search, reranking) for an AI investigation assistant over public-records and risk data, reaching 0.919 MRR.",
+      "Architected multi-step agentic workflows in LangGraph that plan research steps, query premium and open-web sources, and return cited summaries for KYC and fraud investigations.",
+      "Partnered with risk and compliance subject-matter experts and applied scientists to turn ambiguous investigation needs into evaluation datasets and quality criteria.",
+      "Shipped citation, audit-trail and human-review guardrails for low-confidence or ambiguous matches, with LLM-as-a-judge regression tests that reduced false positives before release.",
+      "Scaled an XGBoost entity-resolution system to 13M+ records, matching and ranking identity records across sources while cutting processing time by 42% and the candidate search space by 50%."
     ]
   },
   {
-    id: 2,
-    role: "Gen AI Engineer",
-    company: "Gen AI Engineer @ IUB",
-    duration: "January 2026 – May 2026",
+    id: 6,
+    role: "AI Engineer",
+    company: "AI Engineer @ Quantiphi",
+    duration: "May 2022 – Jul 2024 | India",
     details: [
-      "Built a Pix2Pix-based generative AI system to create museum-style architectural floorplans from spatial room-block constraints, using PyTorch, OpenCV, OCR, and conditional image-to-image translation.",
-      "Designed a 5-channel conditioning pipeline combining RGB overlays, room polygon masks, and centroid heatmaps, improving the model’s ability to learn wall geometry, room boundaries, corridors, and interior partitions.",
-      "Optimized a 7-level U-Net generator and spectral-normalized PatchGAN discriminator with hinge GAN loss, L1 reconstruction loss, InstanceNorm, gradient clipping, and CPU-based training across 300 epochs on 1000 floorplan pairs."
-    ]
-  },
-  {
-    id: 3,
-    role: "Data Analyst",
-    company: "Data Analyst @ Project 990",
-    duration: "May 2025 – August 2025",
-    details: [
-      "Refactored a large-scale extraction pipeline for 2M+ nonprofit records, building a scalable Python-based migration framework to convert unstructured IRS Form 990 filings into structured datasets, improving pipeline efficiency by 20%.",
-      "Discovered and resolved thousands of critical duplicate records during pipeline refactoring, implementing robust deduplication logic that reduced duplicate records by 10%.",
-      "Designed the “U.S. Education Philanthropy Desert” from scratch by preprocessing 3.6M records and developing layered geospatial visualizations in Tableau, enabling interactive analysis across 3,000+ U.S. counties."
-    ]
-  },
-  {
-    id: 4,
-    role: "Data Science Intern",
-    company: "Data Science Intern @ TCR Innovation",
-    duration: "January 2022 – April 2022",
-    details: [
-      "Orchestrated ETL pipelines with Airflow and PostgreSQL, enabling scalable ingestion and transformation of 300K+ employee records.",
-      "Engineered feature pipelines and trained PySpark models for attrition prediction, achieving 85% accuracy with enhanced data flow.",
-      "Deployed Power BI dashboards and monitoring tools, cutting reporting latency by 30% and enabling real-time HR insights."
+      "Owned a RoBERTa NLP pipeline for 175K+ loan and insurance records with GPU-accelerated inference, improving tagging consistency by 30%.",
+      "Developed LLM and RAG prototypes for question answering and extraction over lending and claims documents.",
+      "Collaborated with BFSI client stakeholders to turn lending and claims document needs into production ML solutions.",
+      "Delivered document-AI pipelines, including an LLM few-shot classifier mapping 60K+ documents to 17 categories.",
+      "Implemented human-in-the-loop review for low-confidence extractions and data-privacy controls for financial documents.",
+      "Reduced manual document review by automating ETL with Airflow and PostgreSQL over 300K+ records."
     ]
   }
 ]

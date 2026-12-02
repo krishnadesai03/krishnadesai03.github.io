@@ -168,7 +168,7 @@ export function ContactSection() {
             <FaPhoneAlt className="text-xl" />
             <span className="text-sm font-medium">+1(930) 904-5193</span>
           </div>
-          <a href="https://www.linkedin.com/in/desaikri/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-[#d5dec5] transition-colors group">
+          <a href="https://www.linkedin.com/in/desaikri14/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-[#d5dec5] transition-colors group">
             <FaLinkedin className="text-xl group-hover:scale-110 transition-transform" />
             <span className="text-sm font-medium">LinkedIn</span>
           </a>

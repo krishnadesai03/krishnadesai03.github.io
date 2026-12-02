@@ -34,7 +34,7 @@ export function HeroSection() {
               transition={{ delay: 0.2, duration: 0.6 }}
               className="flex flex-wrap gap-3 mb-6 justify-start lg:justify-end"
             >
-              {["Data", "GenAI", "LLMs", "Agents"].map((tag) => (
+              {["GenAI", "LLMs", "Agents"].map((tag) => (
                 <span
                   key={tag}
                   className="bg-white/20 backdrop-blur-md text-white px-5 py-2 rounded-full text-sm font-medium border border-white/20 shadow-sm"
@@ -52,7 +52,7 @@ export function HeroSection() {
                   />
                   <MapPin className="relative h-5 w-5 text-emerald-400" />
                 </span>
-                San Jose, CA
+                San Francisco Bay Area, CA
               </span>
             </motion.div>
 
